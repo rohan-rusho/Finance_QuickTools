@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:id="@+id/nav_emi" android:title="@string/nav_emi" android:icon="@android:drawable/ic_menu_info_details"/>
+    <item android:id="@+id/nav_discount" android:title="@string/nav_discount" android:icon="@android:drawable/ic_menu_save"/>
+    <item android:id="@+id/nav_gst" android:title="@string/nav_gst" android:icon="@android:drawable/ic_menu_agenda"/>
+    <item android:id="@+id/nav_split" android:title="@string/nav_split" android:icon="@android:drawable/ic_menu_share"/>
+</menu>

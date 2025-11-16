@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent" android:layout_height="match_parent"
+    android:fillViewport="true" android:background="@drawable/bg_background">
+
+    <androidx.constraintlayout.widget.ConstraintLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:padding="12dp">
+
+        <TextView
+            android:id="@+id/titleSplit"
+            android:layout_marginTop="40dp"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:text="Split Bill Calculator"
+            android:textColor="@color/white"
+            android:textSize="26sp"
+            android:textStyle="bold"
+            android:gravity="center"
+            android:padding="12dp"
+            app:layout_constraintTop_toTopOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"/>
+
+        <androidx.cardview.widget.CardView android:id="@+id/inputCardSplit" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_marginTop="14dp" app:cardCornerRadius="12dp" app:cardElevation="6dp" app:layout_constraintTop_toBottomOf="@id/titleSplit" app:layout_constraintStart_toStartOf="parent" app:layout_constraintEnd_toEndOf="parent">
+            <LinearLayout android:orientation="vertical" android:padding="14dp" android:layout_width="match_parent" android:layout_height="wrap_content">
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Total Bill (₹)" android:textStyle="bold" android:textColor="@color/muted_text"/>
+                <EditText android:id="@+id/inputTotalBill" android:layout_width="match_parent" android:layout_height="44dp" android:hint="e.g. 2500" android:inputType="numberDecimal" android:background="@drawable/rounded_input" android:padding="8dp"/>
+
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Number of People" android:layout_marginTop="10dp" android:textStyle="bold" android:textColor="@color/muted_text"/>
+                <EditText android:id="@+id/inputPeople" android:layout_width="match_parent" android:layout_height="44dp" android:hint="e.g. 4" android:inputType="number" android:background="@drawable/rounded_input" android:padding="8dp"/>
+
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Tip (%)" android:layout_marginTop="10dp" android:textStyle="bold" android:textColor="@color/muted_text"/>
+                <EditText android:id="@+id/inputTip" android:layout_width="match_parent" android:layout_height="44dp" android:hint="e.g. 10" android:inputType="numberDecimal" android:background="@drawable/rounded_input" android:padding="8dp"/>
+
+                <Button android:id="@+id/btnCalculateSplit" android:layout_width="match_parent" android:layout_height="44dp" android:text="@string/calculate" android:background="@drawable/blue_gradient" android:textColor="@color/white" android:layout_marginTop="12dp"/>
+            </LinearLayout>
+        </androidx.cardview.widget.CardView>
+
+        <androidx.cardview.widget.CardView android:id="@+id/resultCardSplit" android:layout_width="0dp" android:layout_height="wrap_content" app:cardCornerRadius="12dp" app:cardBackgroundColor="@color/card_bg" android:layout_marginTop="12dp" app:layout_constraintTop_toBottomOf="@id/inputCardSplit" app:layout_constraintStart_toStartOf="parent" app:layout_constraintEnd_toEndOf="parent">
+            <LinearLayout android:orientation="vertical" android:padding="12dp" android:layout_width="match_parent" android:layout_height="wrap_content">
+
+                <TextView android:id="@+id/textSplitResult" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/split_result" android:textSize="18sp" android:textStyle="bold" android:gravity="center"/>
+                <TextView android:id="@+id/textSplitInfo" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="" android:layout_marginTop="6dp" android:gravity="center"/>
+
+                <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:gravity="center" android:layout_marginTop="10dp" android:weightSum="3">
+                    <Button android:id="@+id/btnCopySplit" android:layout_width="0dp" android:layout_weight="1" android:layout_height="40dp" android:text="@string/copy" android:visibility="gone"/>
+                    <Button android:id="@+id/btnShareSplit" android:layout_width="0dp" android:layout_weight="1" android:layout_height="40dp" android:text="@string/share" android:visibility="gone" android:layout_marginStart="6dp" android:layout_marginEnd="6dp"/>
+                    <Button android:id="@+id/btnResetSplit" android:layout_width="0dp" android:layout_weight="1" android:layout_height="40dp" android:text="@string/reset"/>
+                </LinearLayout>
+            </LinearLayout>
+        </androidx.cardview.widget.CardView>
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</ScrollView>

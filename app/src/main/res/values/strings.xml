@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Finance QuickTools</string>
+
+    <string name="nav_emi">EMI</string>
+    <string name="nav_discount">Discount</string>
+    <string name="nav_gst">GST/VAT</string>
+    <string name="nav_split">Split Bill</string>
+
+    <string name="calculate">CALCULATE</string>
+    <string name="reset">RESET</string>
+    <string name="copy">COPY</string>
+    <string name="share">SHARE</string>
+
+    <string name="emi_result">EMI: --</string>
+    <string name="discount_result">Price after discount: --</string>
+    <string name="gst_result">Amount with Tax: --</string>
+    <string name="split_result">Each pays: --</string>
+</resources>
